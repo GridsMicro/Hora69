@@ -1,0 +1,76 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnp.js
+
+# Next.js
+.next/
+out/
+.next/cache/
+
+# Build
+dist/
+build/
+
+# Environment
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+.pytest_cache/
+
+# Database
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Coverage / artifacts
+coverage/
+*.tgz
+
+# Misc
+*.bak
+*.swp
+
+# Ignore JetBrains IDE config
+.idea/
+
+# Ignore local build outputs
+dist/
+build/
+
+# Keep node modules out of the repo
+node_modules/
