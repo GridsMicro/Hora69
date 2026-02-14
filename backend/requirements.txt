@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pyswisseph
+pandas
+pydantic
+sqlalchemy
+psycopg2-binary
+python-dotenv
